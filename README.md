@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Anita! 👋
 
-<!--
-**Anita-faria/Anita-faria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CSE Graduate | Data Science Major | AI & Machine Learning Enthusiast**
 
-Here are some ideas to get you started:
+I recently completed my graduation in Computer Science and Engineering with a major in **Data Science**. I'm passionate about uncovering insights from data and building deep learning models for healthcare and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 My Toolkit
+- **Languages:** Python (Pandas, NumPy, Scikit-Learn), SQL, C, C++, Java
+- **Deep Learning:** PyTorch, TensorFlow (U-Net, Vision Transformers, CAPS-UNETR)
+- **Data Engineering:** Web Scraping (BeautifulSoup/Selenium), Data Cleaning & Standardization
+- **Tools:** Jupyter Notebooks, VS Code, Git/GitHub, Kaggle , colab
+
+### 🔍 Research & Publications
+- **Accepted:** *Leveraging Semi-Supervised Learning for Multimodal Image Classification with Paired CT and MRI*. (Accepted at [28th International Conference On Computer And Information Technology )
+- **Under Review:** *Efficient Brain Tumor Segmentation from MRI Using a 2D Slice-Based MAE-UNet*. (Submitted to a Q3 Journal).
+  - [cite_start]Developed **SliceMAE**, a hybrid SSL architecture achieving an **88.23% Dice Score**[cite: 53].
+
+### 🌱 Currently Exploring
+- Advanced Computer Vision and its applications in medical diagnostics.
+- Large Language Models (LLMs) and their integration into practical tools.
+
+---
+[LinkedIn](YOUR_LINKEDIN_URL) | [Portfolio/Kaggle](YOUR_KAGGLE_LINK)
