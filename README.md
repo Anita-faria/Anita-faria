@@ -20,4 +20,4 @@ I recently completed my graduation in Computer Science and Engineering with a ma
 - Large Language Models (LLMs) and their integration into practical tools.
 
 ---
-[LinkedIn](YOUR_LINKEDIN_URL) | [Portfolio/Kaggle](YOUR_KAGGLE_LINK)
+[LinkedIn](YOUR_LINKEDIN_URL) | [Portfolio/Kaggle](https://www.kaggle.com/work)
